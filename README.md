@@ -1,5 +1,18 @@
 # opencode-auto-approval-plugin
 
+<!-- cspell:ignore lsimons -->
+
+## lsimons fork
+
+This fork loads its TypeScript source directly in OpenCode V2 when installed
+from `github:lsimons/opencode-auto-approval-plugin`. It does not run the upstream
+Git `prepare` hook, install development Git hooks, or fetch `rulesync@latest`
+during installation. The reviewer implementation is unchanged.
+
+The fork's default branch is maintained manually. Use `opencode plugin update
+github:lsimons/opencode-auto-approval-plugin` to pick up a deliberately merged
+update; the bare repository specifier does not automatically follow new commits.
+
 An [OpenCode](https://opencode.ai/) plugin that sends tool operations to a read-only AI reviewer
 before automatically approving them.
 
