@@ -9,6 +9,10 @@ from `github:lsimons/opencode-auto-approval-plugin`. It does not run the upstrea
 Git `prepare` hook, install development Git hooks, or fetch `rulesync@latest`
 during installation. The reviewer implementation is unchanged.
 
+The development build command is `pnpm bundle`, not `pnpm build`: npm treats a
+`build` script as requiring Git dependency preparation. OpenCode 2.7.0 cannot
+run that unnecessary subprocess correctly from its compiled executable.
+
 The fork's default branch is maintained manually. Use `opencode plugin update
 github:lsimons/opencode-auto-approval-plugin` to pick up a deliberately merged
 update; the bare repository specifier does not automatically follow new commits.
@@ -1027,7 +1031,7 @@ pnpm cicheck       # run everything CI runs
 
 | Script                 | Description                                                                      |
 | ---------------------- | -------------------------------------------------------------------------------- |
-| `pnpm build`           | Build the library (ESM + CJS, types) and the `stats` bin into `dist` (`vp pack`) |
+| `pnpm bundle`          | Build the library (ESM + CJS, types) and the `stats` bin into `dist` (`vp pack`) |
 | `pnpm check`           | `vp check` (format, lint) + `typecheck`                                          |
 | `pnpm cicheck`         | `cicheck:code` + `cicheck:content` — what CI runs                                |
 | `pnpm cicheck:code`    | `check` + `test`                                                                 |

@@ -68,7 +68,7 @@ jobs:
         run: pnpm cicheck
 
       - name: Build
-        run: pnpm build
+        run: pnpm bundle
 
       - name: Publish to npm
         # Built above; publishing runs no lifecycle script (prepare, prepack, ...).
