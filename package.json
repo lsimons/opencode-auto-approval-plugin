@@ -44,7 +44,7 @@
     "src"
   ],
   "scripts": {
-    "build": "vp pack",
+    "bundle": "vp pack",
     "check": "vp check --deny-warnings && pnpm run typecheck",
     "cicheck": "pnpm run cicheck:code && pnpm run cicheck:content",
     "cicheck:code": "pnpm run check && pnpm run test",
@@ -57,7 +57,7 @@
     "knip": "knip",
     "oxlint": "vp lint --max-warnings 0",
     "oxlint:fix": "vp lint --fix --max-warnings 0",
-    "prepublishOnly": "pnpm build",
+    "prepublishOnly": "pnpm bundle",
     "secretlint": "secretlint --secretlintignore .gitignore \"**/*\"",
     "sort": "sort-package-json",
     "test": "vp test run --silent=true",

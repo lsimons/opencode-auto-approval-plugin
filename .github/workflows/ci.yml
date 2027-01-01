@@ -50,7 +50,7 @@ jobs:
         run: pnpm cicheck
 
       - name: Build
-        run: pnpm build
+        run: pnpm bundle
 
       - name: Check no uncommitted changes after build
         run: |

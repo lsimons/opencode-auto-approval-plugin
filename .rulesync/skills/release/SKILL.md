@@ -25,7 +25,7 @@ targets:
 4. Run `git pull --ff-only origin main`, then create `release/v<new_version>` from the updated
    branch.
 5. Run `pnpm version <new_version> --no-git-tag-version` to update `package.json`.
-6. Run `pnpm cicheck` and `pnpm build`. Fix failures before continuing.
+6. Run `pnpm cicheck` and `pnpm bundle`. Fix failures before continuing.
 7. Commit the version bump without bypassing hooks and push the release branch.
 8. Open a pull request to `main`. Include the associated issue link in its description, as required
    by this repository. Wait for required checks, then merge the pull request.
